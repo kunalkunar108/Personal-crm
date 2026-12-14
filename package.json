@@ -1,6 +1,6 @@
 {
-  "name": "curakart-ai-crm",
-  "version": "0.1.0",
+  "name": "gymos-crm",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -9,13 +9,12 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.57.4",
+    "jose": "^6.1.0",
     "lucide-react": "^0.468.0",
     "next": "^15.5.6",
-    "openai": "^5.20.0",
+    "postgres": "^3.4.7",
     "react": "^19.1.1",
-    "react-dom": "^19.1.1",
-    "recharts": "^2.15.4"
+    "react-dom": "^19.1.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.14",
